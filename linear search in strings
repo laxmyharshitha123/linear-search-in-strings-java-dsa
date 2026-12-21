@@ -1,0 +1,33 @@
+## linear search in string in main method
+public class main {
+  public static void main(String [] args) {
+     string s = "harshi";
+     char [] arr = s.toCharArray();
+     char target = 'i';
+     boolean found = false;
+     for(int i = 0;i<s.length();i++) {
+         if(s.charAt(i) == target){
+             found = true;
+             break;
+         }
+     }
+     System.out.println("element found");
+  }
+}
+       or (seperate main method)
+public class main {
+  static boolean search(string s,char target) {
+    if(s.length == 0){
+       return false;
+       for(int i = 0;i<s.length();i++) {
+          if(s.charAt(i) == target){
+              return true;
+          }
+       }
+       public static void main(String [] args) {
+           string s = "harshi";
+           char [] arr = s.tocharArray();
+           char target = 'i';
+           System.out.println(search(s,target));
+           }
+      }
